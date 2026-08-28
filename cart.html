@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Cart Dashboard - TechMart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="background-grid"></div>
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+
+  <header class="navbar">
+    <a href="index.html" class="brand">
+      <span class="brand-icon">T</span>
+      <span><strong>TECHMART</strong><small>SMART GROCERY SYSTEM</small></span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="catalog.html">Catalog</a>
+      <a href="planner.html">Meal AI</a>
+      <a href="cart.html" class="active cart-link">Cart <span id="cart-count" class="badge">0</span></a>
+      <a href="tracking.html">Tracking</a>
+    </nav>
+  </header>
+
+  <main class="container cart-page">
+    <section class="page-heading dashboard-heading">
+      <p class="eyebrow">DIGITAL SHOPPING CART</p>
+      <h1>Cart Intelligence <span>Dashboard</span></h1>
+      <p>Your order totals, nutrition estimate, savings, pickup time, rewards, and environmental estimate update
+        automatically.</p>
+    </section>
+
+    <section class="cart-dashboard" aria-label="Cart statistics">
+      <article class="metric-card"><span class="metric-icon">◫</span><small>ITEMS</small><strong
+          id="dashboard-items">0</strong>
+        <div class="metric-bar"><span id="items-bar"></span></div>
+      </article>
+      <article class="metric-card"><span class="metric-icon">⚡</span><small>CALORIES</small><strong
+          id="dashboard-calories">0 kcal</strong>
+        <div class="metric-bar"><span id="calories-bar"></span></div>
+      </article>
+      <article class="metric-card"><span class="metric-icon">↓</span><small>TOTAL SAVINGS</small><strong
+          id="dashboard-savings">$0.00</strong>
+        <div class="metric-bar"><span id="savings-bar"></span></div>
+      </article>
+      <article class="metric-card"><span class="metric-icon">◷</span><small>PICKUP READY</small><strong
+          id="dashboard-pickup">15 min</strong>
+        <div class="metric-bar"><span id="pickup-bar"></span></div>
+      </article>
+      <article class="metric-card"><span class="metric-icon">◎</span><small>CARBON FOOTPRINT</small><strong
+          id="dashboard-carbon">0.0 kg</strong>
+        <div class="metric-bar"><span id="carbon-bar"></span></div>
+      </article>
+      <article class="metric-card"><span class="metric-icon">✦</span><small>LOYALTY POINTS</small><strong
+          id="dashboard-points">0 pts</strong>
+        <div class="metric-bar"><span id="points-bar"></span></div>
+      </article>
+    </section>
+
+    <section class="cart-layout">
+      <section class="cart-items-section">
+        <div class="section-title-row">
+          <div>
+            <p class="eyebrow">ORDER CONTENTS</p>
+            <h2>Your Products</h2>
+          </div><a class="secondary-action" href="catalog.html">Add More Products</a>
+        </div>
+        <div class="table-wrapper">
+          <table class="cart-table">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Qty</th>
+                <th>Line Total</th>
+                <th>Remove</th>
+              </tr>
+            </thead>
+            <tbody id="cart-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <aside class="cart-sidebar">
+        <section class="summary-card">
+          <h3>Smart Cost Estimate</h3>
+          <div class="summary-row"><span>Subtotal</span><strong id="cart-subtotal">$0.00</strong></div>
+          <div class="summary-row"><span>Smart savings</span><strong id="cart-discount">-$0.00</strong></div>
+          <div class="summary-row"><span>Estimated tax</span><strong id="cart-tax">$0.00</strong></div>
+          <div class="summary-row total-row"><span>Estimated total</span><strong id="cart-total">$0.00</strong></div>
+        </section>
+
+        <section class="form-card">
+          <h3>Apply Coupon</h3>
+          <form id="coupon-form" class="stacked-form">
+            <div class="coupon-row"><input type="text" id="coupon-code" placeholder="Try SAVE10"><button
+                type="submit">Apply</button></div>
+          </form>
+        </section>
+
+        <section class="form-card">
+          <h3>Secure Checkout</h3>
+          <form id="checkout-form" class="stacked-form">
+            <label for="card-number">Card Number</label><input type="text" id="card-number" maxlength="16"
+              inputmode="numeric" placeholder="16 digits" required>
+            <label for="cvv">CVV</label><input type="text" id="cvv" maxlength="3" inputmode="numeric"
+              placeholder="3 digits" required>
+            <button type="submit" class="checkout-button">Pay & Schedule Pickup</button>
+          </form>
+        </section>
+      </aside>
+    </section>
+  </main>
+  <footer>
+    <p>TECHMART SYSTEM © 2026</p><span>Dashboard estimates are for demonstration.</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>

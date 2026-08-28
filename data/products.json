@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "name": "Fresh Apples",
+        "price": 3.99,
+        "category": "Fruit",
+        "stock_qty": 10,
+        "image": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 2,
+        "name": "Bananas",
+        "price": 1.49,
+        "category": "Fruit",
+        "stock_qty": 15,
+        "image": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 3,
+        "name": "Whole Milk",
+        "price": 4.29,
+        "category": "Dairy",
+        "stock_qty": 8,
+        "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 4,
+        "name": "Fresh Bread",
+        "price": 2.99,
+        "category": "Bakery",
+        "stock_qty": 6,
+        "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 5,
+        "name": "Eggs",
+        "price": 3.79,
+        "category": "Dairy",
+        "stock_qty": 12,
+        "image": "https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 6,
+        "name": "Tomatoes",
+        "price": 2.49,
+        "category": "Vegetables",
+        "stock_qty": 0,
+        "image": "https://images.unsplash.com/photo-1546094096-0df4bcaaa337?auto=format&fit=crop&w=600&q=80"
+    }
+]

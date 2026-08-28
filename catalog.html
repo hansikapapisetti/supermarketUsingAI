@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TechMart Product Catalog</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="background-grid"></div>
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+
+  <header class="navbar">
+    <a href="index.html" class="brand">
+      <span class="brand-icon">T</span>
+
+      <span>
+        <strong>TECHMART</strong>
+        <small>SMART GROCERY SYSTEM</small>
+      </span>
+    </a>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="catalog.html" class="active">Catalog</a>
+
+      <a href="cart.html" class="cart-link">
+        Cart
+        <span id="cart-count" class="badge">0</span>
+      </a>
+
+      <a href="tracking.html">Tracking</a>
+    </nav>
+  </header>
+
+  <main class="container catalog-page">
+    <section class="catalog-hero">
+      <div>
+        <p class="eyebrow">AI-POWERED SHOPPING EXPERIENCE</p>
+
+        <h1>
+          Smart Grocery
+          <span>Catalog</span>
+        </h1>
+
+        <p class="hero-description">
+          Search, filter, sort, and build your grocery order using
+          our futuristic shopping interface.
+        </p>
+      </div>
+
+      <div class="system-status">
+        <div class="status-row">
+          <span class="status-dot"></span>
+          <span>Store system online</span>
+        </div>
+
+        <strong>20+</strong>
+        <small>Products available</small>
+      </div>
+    </section>
+
+    <section class="catalog-toolbar">
+      <div class="search-group">
+        <label for="product-search">Search products</label>
+
+        <div class="search-box">
+          <span class="search-icon">⌕</span>
+
+          <input type="search" id="product-search" placeholder="Search apples, bread, milk..." autocomplete="off">
+
+          <button type="button" id="clear-search" class="icon-button" aria-label="Clear search">
+            ×
+          </button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label for="category-filter">Category</label>
+
+        <select id="category-filter">
+          <option value="all">All categories</option>
+          <option value="produce">Produce</option>
+          <option value="dairy">Dairy</option>
+          <option value="bakery">Bakery</option>
+          <option value="meat">Meat & Seafood</option>
+          <option value="pantry">Pantry</option>
+          <option value="drinks">Drinks</option>
+          <option value="snacks">Snacks</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="sort-products">Sort by</label>
+
+        <select id="sort-products">
+          <option value="featured">Featured</option>
+          <option value="name-asc">Name: A–Z</option>
+          <option value="name-desc">Name: Z–A</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="stock-high">Most Stock</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="stock-filter">Availability</label>
+
+        <select id="stock-filter">
+          <option value="all">All products</option>
+          <option value="available">In stock only</option>
+          <option value="low">Low stock</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="catalog-control-row">
+      <div>
+        <span id="product-result-count">0 products found</span>
+      </div>
+
+      <div class="view-buttons">
+        <button type="button" id="grid-view-button" class="view-button active" aria-label="Grid view">
+          ▦
+        </button>
+
+        <button type="button" id="compact-view-button" class="view-button" aria-label="Compact view">
+          ☷
+        </button>
+      </div>
+    </section>
+
+    <section class="grid product-grid" id="product-grid">
+      <div class="loading-panel">
+        <div class="loading-spinner"></div>
+        <p>Loading product database...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>TECHMART SYSTEM © 2026</p>
+    <span>Secure local shopping environment</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

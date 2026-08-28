@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Meal Planner - TechMart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-grid"></div>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <header class="navbar">
+        <a href="index.html" class="brand"><span class="brand-icon">T</span><span><strong>TECHMART</strong><small>SMART
+                    GROCERY SYSTEM</small></span></a>
+        <nav><a href="index.html">Home</a><a href="catalog.html">Catalog</a><a href="planner.html" class="active">Meal
+                AI</a><a href="cart.html" class="cart-link">Cart <span id="cart-count" class="badge">0</span></a><a
+                href="tracking.html">Tracking</a></nav>
+    </header>
+
+    <main class="container planner-page">
+        <section class="planner-hero">
+            <p class="eyebrow">AI RECIPE SHOPPING ASSISTANT</p>
+            <h1>Tell us what you want to <span>cook.</span></h1>
+            <p>The planner matches your recipe with available store products, estimates the total, and lets you add each
+                ingredient from the panel on the right.</p>
+        </section>
+
+        <section class="planner-panel">
+            <form id="meal-planner-form">
+                <label for="meal-request">Recipe or meal request</label>
+                <div class="planner-input-row"><input type="text" id="meal-request"
+                        placeholder="Example: chicken pasta for four people" autocomplete="off" required><button
+                        type="submit">Generate Ingredients</button></div>
+                <div class="planner-options">
+                    <div><label for="serving-count">People</label><select id="serving-count">
+                            <option value="1">1 person</option>
+                            <option value="2">2 people</option>
+                            <option value="4" selected>4 people</option>
+                            <option value="6">6 people</option>
+                            <option value="8">8 people</option>
+                        </select></div>
+                    <div><label for="meal-budget">Maximum budget</label><input type="number" id="meal-budget" min="5"
+                            step="5" value="50"></div>
+                    <div><label for="diet-choice">Preference</label><select id="diet-choice">
+                            <option value="standard">Standard</option>
+                            <option value="vegetarian">Vegetarian</option>
+                            <option value="healthy">Healthy</option>
+                            <option value="budget">Budget-friendly</option>
+                        </select></div>
+                </div>
+            </form>
+        </section>
+
+        <section class="quick-meals">
+            <p>Quick ideas</p>
+            <div class="quick-meal-buttons"><button type="button" data-meal="tacos">Tacos</button><button type="button"
+                    data-meal="pasta dinner">Pasta Dinner</button><button type="button"
+                    data-meal="healthy breakfast">Healthy Breakfast</button><button type="button"
+                    data-meal="chicken and rice">Chicken & Rice</button><button type="button"
+                    data-meal="salmon dinner">Salmon Dinner</button></div>
+        </section>
+
+        <section id="meal-results" class="meal-results hidden">
+            <div class="meal-summary">
+                <div>
+                    <p class="eyebrow">GENERATED SHOPPING PLAN</p>
+                    <h2 id="meal-result-title">Meal Plan</h2>
+                    <p id="meal-result-description"></p>
+                </div>
+                <div class="meal-total-panel"><small>ESTIMATED TOTAL</small><strong
+                        id="meal-estimated-total">$0.00</strong><span id="meal-budget-message"></span></div>
+            </div>
+            <div id="recommended-products" class="recommended-products"></div>
+            <div class="planner-actions"><button type="button" id="add-meal-to-cart">Add All Ingredients to
+                    Cart</button><a href="cart.html" class="secondary-action">Open Cart Dashboard</a></div>
+        </section>
+
+        <section id="unsupported-meal" class="unsupported-meal hidden">
+            <h2>Recipe not recognized</h2>
+            <p>Try tacos, pasta, breakfast, chicken and rice, salmon dinner, fruit salad, or sandwiches.</p>
+        </section>
+    </main>
+    <footer>
+        <p>TECHMART SYSTEM © 2026</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
